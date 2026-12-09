@@ -5,7 +5,7 @@ I'm a software engineer whois passionate about making contributions to open sour
 `
 
 ## Favorite Tech:
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=BulatNS31&show_icons=true&locale=en" alt="BulatNS31" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bulatns31&show_icons=true&locale=en" alt="BulatNS31" /></p>
 
 ![Codewars](https://github.r2v.ch/codewars?user=Admiral-General-1&stroke=%23BB432C)
 
