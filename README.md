@@ -5,7 +5,7 @@ I'm a software engineer whois passionate about making contributions to open sour
 `
 
 ## Favorite Tech:
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=david2261&show_icons=true&locale=en" alt="david2261" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=BulatNS31&show_icons=true&locale=en" alt="BulatNS31" /></p>
 
 ![Codewars](https://github.r2v.ch/codewars?user=Admiral-General-1&stroke=%23BB432C)
 
@@ -64,7 +64,7 @@ I'm a software engineer whois passionate about making contributions to open sour
 ## Find me around the web 🌎:
 - Write me an email 📧: admiralgeneral2003@gmail.com
 - Cross paths with me in Telegram 📬: https://t.me/Suleiman_1
-- GitHub Gist 📓: https://gist.github.com/David2261
+- GitHub Gist 📓: https://gist.github.com/BulatNS31
 
 ## My social life 🚵
 - My daily life: <a href="https://instagram.com/tq_elly">tq_elly</a>
